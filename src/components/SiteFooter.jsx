@@ -21,6 +21,7 @@ export default function SiteFooter() {
             <a href="/afaan-oromo/">Afaan Oromo</a>
             <a href="/languages/">Languages</a>
             <a href="/#classes">Online classes</a>
+            <a href="/blog">Blog</a>
             <a href="/support/">Support</a>
           </div>
           <div className="footer-col">
